@@ -1,0 +1,128 @@
+/* =========================================================
+   WarmthLink — Design Tokens & Base Styles
+   Deep charcoal canvas with warm amber, muted orange & cream
+   ========================================================= */
+
+:root {
+  /* Surface palette */
+  --bg-deep: #0c0b0a;
+  --bg-elevated: #141210;
+  --bg-card: rgba(24, 21, 18, 0.78);
+  --bg-card-solid: #171412;
+  --bg-card-hover: rgba(31, 26, 22, 0.92);
+
+  /* Text palette */
+  --text-cream: #f5efe6;
+  --text-secondary: #b8ad9d;
+  --text-muted: #847a6c;
+
+  /* Warm accents */
+  --amber: #e89c4a;
+  --amber-bright: #f4be75;
+  --ember: #cf6f3e;
+  --cream-soft: #f7e8d0;
+
+  /* Borders & glows */
+  --border-subtle: rgba(245, 232, 212, 0.09);
+  --border-medium: rgba(245, 232, 212, 0.16);
+  --border-amber: rgba(232, 156, 74, 0.36);
+  --glow-amber: rgba(232, 156, 74, 0.18);
+  --glow-ember: rgba(207, 111, 62, 0.14);
+
+  /* Typography */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+  /* Layout */
+  --container-max: 1180px;
+  --nav-height: 76px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-card: 0 18px 48px rgba(0, 0, 0, 0.36);
+  --shadow-glow: 0 12px 36px rgba(232, 156, 74, 0.16);
+
+  /* Transitions */
+  --ease-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+
+  color-scheme: dark;
+}
+
+/* Basic CSS reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--nav-height) + 18px);
+  background-color: var(--bg-deep);
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  background-color: var(--bg-deep);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: clip;
+}
+
+img,
+svg {
+  display: block;
+}
+
+button,
+a {
+  font-family: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul {
+  margin: 0;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+/* Accessible keyboard focus indicator */
+:focus-visible {
+  outline: 2px solid var(--amber-bright);
+  outline-offset: 3px;
+}
+
+/* Subtle text selection color */
+::selection {
+  background-color: rgba(232, 156, 74, 0.32);
+  color: var(--text-cream);
+}
+
+/* Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
