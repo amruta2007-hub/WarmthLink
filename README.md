@@ -78,9 +78,9 @@ This helps NGOs organise resources and identify remaining unmet needs.
 
 WarmthLink is deployed using Amazon S3 Static Website Hosting.
 
-AWS Service: Amazon S3
-Region: Asia Pacific (Mumbai)
-Live Demo: YOUR_S3_WEBSITE_ENDPOINT
+- AWS Service: Amazon S3
+- Region: Asia Pacific (Mumbai)
+- Live Demo: http://warmthlink-demo-2026.s3-website.ap-south-1.amazonaws.com/
 
 ## ⚙️ How It Works
 
