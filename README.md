@@ -1,178 +1,144 @@
 # WarmthLink ❄️
 
-### Connecting Winter Donations with People Who Need Them.
+**Connecting Winter Donations with People Who Need Them.**
 
-WarmthLink is a winter donation management platform designed to help NGOs organise available winter essentials, manage community requirements and match donations with people who need them.
+WarmthLink is a winter donation management platform designed to help NGOs organise winter essentials, manage community requests, and match available donations with people who need them.
 
-Instead of managing donations and requests separately, WarmthLink brings these activities together in one organised dashboard.
+## 🌐 Live Demo
 
-## 🌟 The Problem
+**[Visit WarmthLink](http://warmthlink-demo-2026.s3-website.ap-south-1.amazonaws.com/)**
 
-During winter, many communities need essential items such as blankets, sweaters and warm clothing.
+**[GitHub Repository](https://github.com/amruta2007-hub/WarmthLink)**
 
-However, NGOs can face challenges such as:
+## 🎯 Problem Statement
 
-- Managing donations from different sources.
-- Keeping track of available inventory.
-- Understanding community requirements.
-- Identifying which donations can fulfil specific needs.
-- Tracking donation allocations and distribution progress.
+During winter, many people need essential items such as blankets, sweaters, jackets, and warm clothing. At the same time, NGOs receive donations but may struggle to organise inventory, track requests, and distribute available resources efficiently.
+
+WarmthLink aims to make this process more organised through a simple digital platform.
 
 ## 💡 Our Solution
 
-WarmthLink provides a centralised platform where NGOs can manage winter donations and community requests.
+WarmthLink provides an NGO-focused dashboard to manage winter donations and community requests in one place.
 
-Its rule-based matching engine compares available inventory with community requirements and suggests suitable donation allocations.
+### Key Features
 
-This helps NGOs organise resources and identify remaining unmet needs.
+- **Donation Management:** Add, view, search, filter, and manage donated winter essentials.
+- **Community Requests:** Record requests for winter essentials and manage their priority.
+- **Smart Matching:** A rule-based matching system connects available donations with requests based on item categories and priority.
+- **Allocation Tracking:** Track allocations through Pending, In Progress, and Distributed statuses.
+- **Impact Dashboard:** View donation, request, and allocation statistics.
+- **Data Persistence:** Save prototype data in browser localStorage.
+- **Responsive Interface:** A clean, dark-themed interface with a winter-inspired visual design.
 
-## ✨ Key Features
-
-### 1. NGO Dashboard
-- Overview of donation and request activity.
-- Dashboard statistics.
-- Easy navigation between management sections.
-
-### 2. Donation Management
-- Add winter essentials.
-- Manage donation quantities and categories.
-- Search and filter donations.
-- View available inventory.
-
-### 3. Community Request Management
-- Register community requirements.
-- Specify required items and quantities.
-- Set request priority.
-- View and filter requests.
-
-### 4. Smart Donation Matching
-- Match donations with requests based on item category.
-- Consider available inventory.
-- Prioritise requests by urgency.
-- Suggest partial and complete matches.
-- Identify unfulfilled quantities.
-- Prevent over-allocation.
-
-### 5. Allocation & Distribution Tracking
-- View confirmed allocations.
-- Track allocation quantities.
-- Update distribution statuses.
-- Monitor pending, in-progress and distributed allocations.
-
-### 6. Impact Reports
-- View donation statistics.
-- Analyse community requests.
-- Monitor available, allocated and distributed inventory.
-
-## 🛠️ Technology Stack
+## ⚙️ Technology Stack
 
 | Technology | Purpose |
 |---|---|
 | React | Frontend development |
 | Vite | Development and build tool |
 | JavaScript | Application logic |
-| CSS | UI design and styling |
-| localStorage | Browser-based data persistence |
+| HTML5 | Page structure |
+| CSS3 | Styling and responsive design |
+| Amazon S3 | Static website hosting |
+| Browser localStorage | Prototype data persistence |
 
-## AWS Deployment
+## ☁️ AWS Integration
 
-WarmthLink is deployed using Amazon S3 Static Website Hosting.
+WarmthLink is deployed using **Amazon S3 Static Website Hosting**.
 
 - AWS Service: Amazon S3
-- Region: Asia Pacific (Mumbai)
-- Live Demo: http://warmthlink-demo-2026.s3-website.ap-south-1.amazonaws.com/
+- AWS Region: Asia Pacific (Mumbai) – ap-south-1
+- Hosting: S3 Static Website Hosting
+- [Open Live AWS Deployment](http://warmthlink-demo-2026.s3-website.ap-south-1.amazonaws.com/)
 
-## ⚙️ How It Works
+The React production build is uploaded to an S3 bucket and served through its static website endpoint.
 
-1. NGOs add available winter donations.
-2. NGOs enter community requirements.
-3. The matching engine compares donations and requests.
-4. Suitable donation quantities are suggested.
-5. NGOs allocate available donations.
-6. Distribution progress is updated.
-7. Dashboard reports reflect the current prototype data.
-
-## 🧪 Example Matching Scenario
-
-Suppose an NGO has 50 available blankets.
-
-Two communities submit requests:
-
-| Community | Required Blankets |
-|---|---:|
-| Community A | 30 |
-| Community B | 25 |
-
-The matching engine suggests:
-
-| Community | Suggested Allocation |
-|---|---:|
-| Community A | 30 |
-| Community B | 20 |
-| Remaining unmet need | 5 |
-
-This demonstrates how available donations can be distributed across multiple community requirements without exceeding available stock.
-
-## 🚀 Getting Started
+## 🖥️ Run Locally
 
 ### Prerequisites
 
 - Node.js
 - npm
+- Git
 
 ### Installation
 
-Clone the repository:
+1. Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/amruta2007-hub/WarmthLink.git
 ```
 
-Navigate to the frontend directory:
+2. Navigate to the project directory:
 
 ```bash
-cd WarmthLink/frontend
+cd WarmthLink
 ```
 
-Install dependencies:
+3. Install dependencies:
 
 ```bash
 npm install
 ```
 
-Start the development server:
+4. Start the development server:
 
 ```bash
 npm run dev
 ```
 
-Open the local URL displayed in your terminal.
+5. Open the local URL displayed in your terminal.
 
 ### Production Build
+
+To create a production build:
 
 ```bash
 npm run build
 ```
 
-## 🔒 Current Prototype Limitations
+The production-ready files will be generated inside the `dist` folder.
 
-WarmthLink is currently a frontend hackathon prototype.
+## 🔄 How It Works
 
-- Data is stored in browser localStorage.
+1. NGOs add available winter donations.
+2. Community requests are recorded with item categories and priority.
+3. The matching engine compares available donations with requests.
+4. Matching results help organise possible allocations.
+5. NGOs can track allocation progress.
+6. Dashboard reports display the current prototype data.
+
+## ⚠️ Current Limitations
+
+- This is a hackathon prototype.
 - Login and NGO access are simulated.
-- There is no production backend or database.
-- There is no real multi-NGO authentication or data isolation.
-- Donation matching uses rule-based logic, not an external AI model.
-- Distribution statuses are manually updated and do not verify physical delivery.
+- Data is stored locally in the browser using localStorage.
+- There is no central backend database or real-time synchronisation.
+- Matching is rule-based, not powered by machine learning.
+- Actual physical delivery and beneficiary verification are not handled by the application.
 
-These features can be extended through a secure backend and authentication system in a future version.
+## 🚀 Future Improvements
 
-## 🎯 Project Goal
+- Backend and central database integration.
+- Secure authentication and separate NGO accounts.
+- Location-based donation matching.
+- Real-time inventory updates.
+- Verified distribution tracking.
+- Notifications for new donations and requests.
 
-Our goal is to make winter donation management more organised, transparent and efficient by connecting available resources with community requirements.
+## 🛠️ Built With
 
-**Because every blanket, sweater and winter essential can make a difference.**
+WarmthLink was developed as part of **AWS Winter Hacks 2026**.
 
----
+Development assistance tools:
+- Antigravity
+- GitHub Copilot
+- ChatGPT
 
-Made with ❤️ for communities that need warmth.
+## ❤️ Our Vision
+
+We believe that every winter donation can make a difference.
+
+WarmthLink aims to connect available resources with genuine needs and make winter donation management more organised, accessible, and efficient.
+
+**Together, let's make winter warmer.** ❄️
