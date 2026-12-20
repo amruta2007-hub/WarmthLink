@@ -74,6 +74,14 @@ This helps NGOs organise resources and identify remaining unmet needs.
 | CSS | UI design and styling |
 | localStorage | Browser-based data persistence |
 
+## AWS Deployment
+
+WarmthLink is deployed using Amazon S3 Static Website Hosting.
+
+AWS Service: Amazon S3
+Region: Asia Pacific (Mumbai)
+Live Demo: YOUR_S3_WEBSITE_ENDPOINT
+
 ## ⚙️ How It Works
 
 1. NGOs add available winter donations.
